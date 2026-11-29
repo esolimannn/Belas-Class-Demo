@@ -63,7 +63,6 @@ nav a:hover {
 
 /* Main content */
 main {
-    display: block;
     width: 100%;
     margin: 20px auto;
     padding: 20px;
@@ -88,12 +87,29 @@ main p {
     line-height: 1.7;
 }
 
-/* Sections and sidebar */
-.content,
+/* Two-column layout */
+.multi_col {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.content {
+    width: 70%;
+    min-width: 0;
+}
+
+.highlight {
+    width: 30%;
+    min-width: 0;
+    background-color: firebrick;
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 15px;
+}
+
 #sidebar {
-    display: block;
-    width: 100%;
-    margin: 20px 0;
+    margin-top: 20px;
 }
 
 /* Images */
@@ -158,31 +174,13 @@ footer {
     nav a {
         font-size: 17px;
     }
-/* Two-column layout */
 
-.multi_col {
-    display: flex;
-    gap: 20px;
-    align-items: flex-start;
-}
+    .multi_col {
+        flex-direction: column;
+    }
 
-.content {
-    width: 70%;
-}
-
-.highlight {
-    width: 30%;
-    background-color: firebrick;
-    padding: 20px;
-    border: 2px solid black;
-    border-radius: 15px;
-}
-
-/* Responsive images */
-
-img {
-    max-width: 100%;
-    height: auto;
-    display: block;
-    margin: 20px auto;
+    .content,
+    .highlight {
+        width: 100%;
+    }
 }
