@@ -191,3 +191,15 @@ footer {
     display: block;
     margin: 20px 0 0 auto;
 }
+.bottom-right-image {
+    display: flex;
+    justify-content: flex-end;
+    margin: -10px 20px 20px 0;
+}
+
+.bottom-right-image img {
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
