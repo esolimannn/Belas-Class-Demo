@@ -1,31 +1,162 @@
-/*responsive images*/
-img {
-    max-width: 100%
-    height: auto;
+/* Overall page */
+* {
+    box-sizing: border-box;
 }
-header h1 {
+
+body {
+    background-color: red;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
     color: black;
 }
-/*2-column layout*/
-main {
-    display: flex;
-    gap: 20px;
-}
-.content {
-    flex: 2;
+
+/* Main container */
+#container {
+    background-color: firebrick;
+    width: 950px;
+    max-width: calc(100% - 30px);
+    margin: 20px auto;
+    border: 2px solid black;
+    padding: 20px;
+    border-radius: 20px;
 }
 
-#sidebar {
-    flex: 1;
-}
-
-.copyright {
+/* Header */
+header {
     text-align: center;
+    padding: 30px 10px;
+    color: black;
 }
-/* nav as a horizontal list */
+
+header h1 {
+    font-size: 36px;
+}
+
+/* Navigation */
+nav {
+    border-top: 4px solid magenta;
+    border-bottom: 4px solid saddlebrown;
+    padding: 15px 0;
+}
+
 nav ul {
     list-style: none;
-    padding: 0;
     display: flex;
-    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    color: black;
+    font-size: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* Main content */
+main {
+    display: block;
+    width: 100%;
+    margin: 20px auto;
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 20px;
+    background-color: firebrick;
+}
+
+main h2 {
+    text-align: center;
+    color: black;
+    font-size: 28px;
+}
+
+main h3 {
+    color: black;
+    margin-top: 25px;
+}
+
+main p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Sections and sidebar */
+.content,
+#sidebar {
+    display: block;
+    width: 100%;
+    margin: 20px 0;
+}
+
+/* Images */
+main img {
+    display: block;
+    width: 600px;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 20px;
+}
+
+/* Lists */
+main ul {
+    line-height: 1.8;
+}
+
+/* Links */
+main a {
+    color: black;
+}
+
+main a:hover {
+    color: white;
+}
+
+/* Horizontal lines */
+hr {
+    border: none;
+    border-top: 3px solid magenta;
+    margin: 25px 0;
+}
+
+/* Footer */
+footer {
+    padding: 30px 10px;
+    text-align: center;
+    border-top: 4px solid magenta;
+    color: black;
+}
+
+/* Smaller screens */
+@media (max-width: 600px) {
+    #container {
+        max-width: calc(100% - 16px);
+        padding: 10px;
+        margin: 8px auto;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 17px;
+    }
+
 }
