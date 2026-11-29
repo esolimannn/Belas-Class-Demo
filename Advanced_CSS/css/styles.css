@@ -1,0 +1,31 @@
+/*responsive images*/
+img {
+    max-width: 100%
+    height: auto;
+}
+header h1 {
+    color: black;
+}
+/*2-column layout*/
+main {
+    display: flex;
+    gap: 20px;
+}
+.content {
+    flex: 2;
+}
+
+#sidebar {
+    flex: 1;
+}
+
+.copyright {
+    text-align: center;
+}
+/* nav as a horizontal list */
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
