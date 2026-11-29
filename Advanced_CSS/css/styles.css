@@ -158,5 +158,31 @@ footer {
     nav a {
         font-size: 17px;
     }
+/* Two-column layout */
 
+.multi_col {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.content {
+    width: 70%;
+}
+
+.highlight {
+    width: 30%;
+    background-color: firebrick;
+    padding: 20px;
+    border: 2px solid black;
+    border-radius: 15px;
+}
+
+/* Responsive images */
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
 }
