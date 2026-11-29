@@ -23,7 +23,7 @@ header {
 
 nav {
     text-align: center;
-    border-top: 4px solid magenta;
+    border-top: 4px solid rgb(255, 129, 255);
     border-bottom: 4px solid saddlebrown;
     padding: 20px 0;
 }
@@ -61,5 +61,5 @@ main img {
 footer {
     padding: 40px 0;
     text-align: center;
-     border-top: 4px solid magenta;
+     border-top: 4px solid rgb(255, 129, 255);
 }
