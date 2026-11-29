@@ -31,7 +31,9 @@ nav {
 nav a {
     color: black;
     font-size: 30px;
-    margin: 0 25px;
+    margin-right: 40px;
+    margin-left: 40px;
+    display: inline-block;
 }
 
 nav a:hover {
