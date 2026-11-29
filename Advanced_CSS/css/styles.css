@@ -122,12 +122,11 @@ main img {
     border-radius: 20px;
 }
 
-/* Lists */
+/* Lists and links */
 main ul {
     line-height: 1.8;
 }
 
-/* Links */
 main a {
     color: black;
 }
@@ -143,6 +142,20 @@ hr {
     margin: 25px 0;
 }
 
+/* Fanbase bottom-right image */
+.bottom-right-image {
+    display: flex;
+    justify-content: flex-end;
+    margin: -10px 20px 20px 0;
+}
+
+.bottom-right-image img {
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+
 /* Footer */
 footer {
     padding: 30px 10px;
@@ -151,7 +164,7 @@ footer {
     color: black;
 }
 
-/* Smaller screens */
+/* Mobile layout */
 @media (max-width: 600px) {
     #container {
         max-width: calc(100% - 16px);
@@ -183,23 +196,12 @@ footer {
     .highlight {
         width: 100%;
     }
-}
-.bottom-image {
-    width: 250px;
-    max-width: 100%;
-    height: auto;
-    display: block;
-    margin: 20px 0 0 auto;
-}
-.bottom-right-image {
-    display: flex;
-    justify-content: flex-end;
-    margin: -10px 20px 20px 0;
-}
 
-.bottom-right-image img {
-    width: 250px;
-    max-width: 100%;
-    height: auto;
-    border-radius: 15px;
+    .bottom-right-image {
+        margin: 10px 5px 20px 0;
+    }
+
+    .bottom-right-image img {
+        width: 200px;
+    }
 }
