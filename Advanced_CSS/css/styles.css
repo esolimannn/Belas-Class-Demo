@@ -196,12 +196,18 @@ footer {
     .highlight {
         width: 100%;
     }
-
     .bottom-right-image {
-        margin: 10px 5px 20px 0;
-    }
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    padding-right: 20px;
+    margin-top: 100px;
+    margin-bottom: 30px;
+}
 
-    .bottom-right-image img {
-        width: 200px;
-    }
+.bottom-right-image img {
+    width: 350px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
 }
