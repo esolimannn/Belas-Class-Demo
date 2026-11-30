@@ -296,3 +296,7 @@ main h4 {
 main h3 {
     color: #4d0000;
 }
+
+header h1 {
+    color: black !important;
+}
