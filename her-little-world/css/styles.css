@@ -78,3 +78,160 @@ nav a:hover {
     font-weight: 600;
 }
 
+.hero h2 {
+    font-size: 52px;
+    line-height: 1.1;
+    margin: 15px 0;
+    color: #725A50;
+}
+
+.intro {
+    max-width: 550px;
+    margin: 0 auto 30px;
+    color: #806D64;
+}
+
+.hero img {
+     width: 100%;
+    max-height: 460px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 8px solid #FFFFFF;
+    box-shadow: 0 8px 22px rgba(90, 65, 55, 0.12);
+}
+
+.caption {
+     font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 20px;
+    color: #A47C7A;
+}
+
+/*welcome section*/
+
+.welcome {
+    background-color: #EBCFD0;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+/*page link cards*/
+
+.page-links {
+    display: grid;
+    grid-template-columns: repeat (2, 1fr);
+    gap: 25px;
+     max-width: 1000px;
+    margin: 60px auto;
+    padding: 0 25px;
+}
+
+.page-links article {
+    background-color: #FFFFFF;
+    padding: 30px;
+    border: 1px solid #E4D6C9;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(90, 65, 55, 0.08);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.page-links article:hover {
+    transform: translateY(-5px);
+}
+
+.page-links h3 {
+    color: #A47C7A;
+    font-size: 28px;
+    margin-top: 0;
+}
+
+.page-links p {
+    font-size: 14px;
+    color: #806D64;
+}
+
+.page-links a {
+    display: inline-block;
+    color: #725A50;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid #B47F87;
+    padding-bottom: 3px;
+}
+
+/*footer*/
+
+footer {
+    background-color: #C8D1BD;
+    text-align: center;
+    padding: 20px;
+    color: #40513D;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+}
+
+/* TABLET RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+    header h1 {
+        font-size: 36px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .hero h2 {
+        font-size: 42px;
+    }
+
+    .page-links {
+        gap: 15px;
+    }
+
+}
+
+/*mobile respopnsive design*/
+
+@media screen and (max-width: 480px) {
+
+    header {
+        padding: 20px 10px;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    nav {
+        gap: 10px 15px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 45px 18px;
+    }
+
+    .hero h2 {
+        font-size: 36px;
+    }
+
+    .welcome h2 {
+        font-size: 30px;
+    }
+
+    .page-links {
+        grid-template-columns: 1fr;
+        margin: 35px auto;
+    }
+
+    .page-links article {
+        padding: 25px;
+    }
+
+}
