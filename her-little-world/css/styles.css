@@ -1,0 +1,80 @@
+/*page styling*/
+*{
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #F6EFE5
+    color: #665344;
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Cormorant Garamonn', serif;
+    font-weight: 600;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/*header and nav*/
+
+header {
+    background-color: #F6EFE5;
+    padding: 25px 5%;
+    text-align: center;
+    border-bottom: 1px solid #E4D6C9;
+}
+
+header h1 {
+    font-size: 42px;
+    margin: 0 0 15px;
+    color: #725a50
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: #725A50;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #B47F87;
+}
+
+nav a:hover {
+    color: #B47F87;
+}
+
+/*homepage*/
+
+.hero {
+    text-align: center;
+    padding: 65px 20px 50px;
+    max-width: 10000px;
+    margin: auto;
+}
+
+.eyebrow {
+    color: #A47C7A;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
